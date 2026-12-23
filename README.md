@@ -1,4 +1,6 @@
-\# TaxTask - 세무 신고 일정 관리
+# TaxTask - 세무 신고 일정 관리
+
+배포 주소: https://taxtask.vercel.app
 
 
 
@@ -50,9 +52,9 @@ npm install
 
 ```
 
-VITE\_SUPABASE\_URL=프로젝트 주소
+VITE_SUPABASE_URL=프로젝트 주소
 
-VITE\_SUPABASE\_PUBLISHABLE\_KEY=공개 키
+VITE_SUPABASE_PUBLISHABLE_KEY=공개 키
 
 ```
 
