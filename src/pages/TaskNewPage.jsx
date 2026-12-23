@@ -1,5 +1,21 @@
+import { useNavigate } from 'react-router'
+import TaskForm from '../components/tasks/TaskForm'
+import { createTask } from '../lib/taskApi'
+
 function TaskNewPage() {
-  return <h2>업무 등록</h2>
+  const navigate = useNavigate()
+
+  async function handleCreate(values) {
+    const task = await createTask(values)
+    navigate(`/tasks/${task.id}`)
+  }
+
+  return (
+    <>
+      <h2>업무 등록</h2>
+      <TaskForm submitLabel="등록" onSubmit={handleCreate} />
+    </>
+  )
 }
 
 export default TaskNewPage

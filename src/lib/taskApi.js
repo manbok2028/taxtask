@@ -19,4 +19,25 @@ export async function fetchTask(id) {
 
   if (error) throw error
   return data
+}  export async function createTask(values) {
+  const { data, error } = await supabase
+    .from('tasks')
+    .insert(values)
+    .select()
+    .single()
+
+  if (error) throw error
+  return data
+}
+
+export async function updateTask(id, values) {
+  const { data, error } = await supabase
+    .from('tasks')
+    .update(values)
+    .eq('id', id)
+    .select()
+    .single()
+
+  if (error) throw error
+  return data
 }
