@@ -7,7 +7,7 @@ function TaskNewPage() {
 
   async function handleCreate(values) {
     const task = await createTask(values)
-    navigate(`/tasks/${task.id}`)
+    navigate(`/tasks/${task.id}`, { state: { message: '업무가 등록되었습니다.' } })
   }
 
   return (

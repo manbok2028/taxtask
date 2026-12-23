@@ -40,4 +40,13 @@ export async function updateTask(id, values) {
 
   if (error) throw error
   return data
+}  export async function deleteTask(id) {
+  const { error } = await supabase
+    .from('tasks')
+    .delete()
+    .eq('id', id)
+    .select()
+    .single()
+
+  if (error) throw error
 }

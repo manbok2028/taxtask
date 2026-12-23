@@ -32,7 +32,7 @@ function TaskEditPage() {
 
   async function handleUpdate(values) {
     await updateTask(id, values)
-    navigate(`/tasks/${id}`)
+    navigate(`/tasks/${id}`, { state: { message: '업무가 수정되었습니다.' } })
   }
 
   return (
